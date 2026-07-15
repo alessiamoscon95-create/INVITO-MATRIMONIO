@@ -1,0 +1,10 @@
+PRONTO DA PUBBLICARE
+
+1) Decomprimi questo ZIP.
+2) Carica la cartella su un servizio di hosting statico.
+3) Apri il link e fai una risposta di prova.
+4) Al primo invio, FormSubmit può chiedere di attivare l'invio con una mail mandata a marmosc11@gmail.com.
+5) Conferma quella mail e rifai la prova.
+
+Gli invitati NON inseriscono la loro email.
+Il sito contiene meta noindex,nofollow: non chiede ai motori di ricerca di indicizzarlo.
